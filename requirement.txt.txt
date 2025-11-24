@@ -1,0 +1,27 @@
+# ----------------------------
+# BACKEND REQUIREMENTS (Flask)
+# ----------------------------
+Flask==3.0.3
+Flask-Cors==4.0.0
+Flask-SQLAlchemy==3.1.1
+Werkzeug==3.0.4
+tensorflow==2.16.1
+keras==3.3.3
+numpy==1.26.4
+Pillow==10.3.0
+gunicorn==22.0.0
+requests==2.32.3
+
+# ----------------------------
+# FRONTEND REQUIREMENTS (React)
+# ----------------------------
+# Install using: npm install
+@emotion/react
+@emotion/styled
+@mui/icons-material
+@mui/material
+axios
+react
+react-dom
+react-router-dom
+react-scripts
